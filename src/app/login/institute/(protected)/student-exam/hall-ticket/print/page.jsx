@@ -172,7 +172,7 @@ export default function PrintHallTicket() {
 
               {/* BACKGROUND TEMPLATE */}
               <img
-                src="/admit.jpeg"
+                src="/admit.png"
                 className="absolute top-0 left-0 w-full h-full"
               />
 
@@ -204,38 +204,38 @@ export default function PrintHallTicket() {
               {photoUrl && (
                 <img
                   src={photoUrl}
-                  className="absolute top-[395px] left-[600px] w-[150px] h-[190px] object-cover"
+                  className="absolute top-[403px] left-[598px] w-[160px] h-[170px] object-cover"
                 />
               )}
 
               {/* COURSE NAME */}
-                          <div className="absolute top-[430px] left-[230px] text-lg">
+                          <div className="absolute top-[430px] left-[230px] text-lg font-bold">
   {student.className || student.courseName || ""}
 </div>
 
               {/* STUDENT NAME */}
-              <div className="absolute top-[390px] left-[220px] text-[18px]">
+              <div className="absolute top-[400px] left-[230px] text-[18px] font-bold">
                 {student.studentName}
               </div>
               {/* ROLL NUMBER */}
 
-<div className="absolute top-[470px] left-[220px] text-lg font-semibold">
+<div className="absolute top-[468px] left-[230px] text-lg font-bold">
      {student.rollNumber || ""}
 </div>
 
               {/* FATHER NAME */}
-              <div className="absolute top-[550px] left-[280px] text-[18px]">
+              <div className="absolute top-[537px] left-[290px] text-[18px] font-bold">
                 {student.fatherName}
               </div>
 
   {/* =========================================
                   DATE OF BIRTH
               ========================================= */}
-              <div className="absolute top-[510px] left-[220px] text-[18px]">
+              <div className="absolute top-[500px] left-[230px] text-[18px] font-bold">
                 {formatDOB(student.dob)}
               </div>
 
-              <div className="absolute top-[430px] left-[450px] text-[13px]">
+              <div className="absolute top-[435px] left-[460px] text-[18px] font-bold">
                 {student.batch || ""}
               </div>
 
