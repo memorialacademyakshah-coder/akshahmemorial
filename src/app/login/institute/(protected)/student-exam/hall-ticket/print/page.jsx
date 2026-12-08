@@ -201,12 +201,14 @@ export default function PrintHallTicket() {
               </div> */}
 
               {/* PHOTO */}
-              {photoUrl && (
-                <img
-                  src={photoUrl}
-                  className="absolute top-[403px] left-[598px] w-[160px] h-[170px] object-cover"
-                />
-              )}
+          {/* PHOTO */}
+{photoUrl && (
+  <img
+    src={photoUrl}
+    alt={`Photo of ${student.studentName}`}
+    className="absolute top-[405px] left-[601px] w-[155px] h-[165px] object-cover object-top"
+  />
+)}
 
               {/* COURSE NAME */}
                           <div className="absolute top-[430px] left-[230px] text-lg font-bold">
