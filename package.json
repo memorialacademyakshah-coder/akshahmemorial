@@ -17,6 +17,7 @@
     "appwrite": "^22.0.0",
     "axios": "^1.13.4",
     "browser-image-compression": "^2.0.2",
+    "exceljs": "^4.4.0",
     "file-saver": "^2.0.5",
     "framer-motion": "^12.38.0",
     "gsap": "^3.14.2",

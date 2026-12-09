@@ -250,10 +250,10 @@ export default function AdmissionList() {
           <tr>
 
             <th className="border p-2">S/N</th>
-            <th className="border p-2">Status</th>
             <th className="border p-2">Photo</th>
             <th className="border p-2">Batch</th>
             <th className="border p-2">Student Name</th>
+            <th className="border p-2">Father Name</th>
             <th className="border p-2">Class</th>
             <th className="border p-2">Mobile</th>
             <th className="border p-2">Course</th>
@@ -292,11 +292,7 @@ export default function AdmissionList() {
                   {startIndex + index + 1}
                 </td>
 
-                {/* STATUS */}
-
-                <td className="border p-2">
-                  {item.status}
-                </td>
+             
 
                 {/* PHOTO */}
 
@@ -326,6 +322,12 @@ export default function AdmissionList() {
 
                 <td className="border p-2">
                   {item.studentName}
+                </td>
+
+                   {/* Father name  */}
+
+                <td className="border p-2">
+                  {item.fatherName || "-"}
                 </td>
 
                 {/* CLASS */}
